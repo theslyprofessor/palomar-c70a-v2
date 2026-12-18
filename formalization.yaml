@@ -4,7 +4,7 @@ version: "v0.4"
 project:
   name: "Lean 4 proof of Milman reverse Brunn-Minkowski C_70 < 1.7419 and even slicing L_sym < 0.29804"
   description: >-
-    Lean 4.38.0-rc1 + Mathlib formalization certifying the complete analytic and
+    Lean 4.36.0 + Mathlib formalization certifying the complete analytic and
     polynomial certificate for Milman's reverse Brunn-Minkowski constant C_70 < 17419/10000
     (1.7419) and the even slicing constant L_sym < 29804/100000 (0.29804). Establishes the
     global 3-variable operator inequality (h_dd r s)^2 <= phi a r s via exact 1D AM-GM collapse,
