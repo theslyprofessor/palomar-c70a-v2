@@ -26,6 +26,15 @@ classification:
     - "52A40"
 
 sources:
+  - title: "Milman Reverse Brunn-Minkowski C_70 < 1.7419 and Even Slicing L_sym < 0.29804 Certificate"
+    authors:
+      - "Nakul Tiruviluamala"
+    id: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_70a_v2"
+    type: "other"
+    location: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_70a_v2"
+    relationship: "formalizes"
+    author_endorsement: "authored"
+    note: "Exact rational polynomial certificate and proof formalized in this repository."
   - title: "Optimization Problems: Constant 70a (Milman reverse Brunn-Minkowski constant)"
     contributors:
       - name: "Terence Tao"
