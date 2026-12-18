@@ -71,10 +71,6 @@ open Real MeasureTheory intervalIntegral
 
 @[expose] public noncomputable def h_dd (r s : ℝ) : ℝ := hStar_dd r s + c_param
 
-/-! ## Section 1: Exact Beta-Moment Identity & Concavity Transfer -/
-
-/-- Exact Euler Beta integral `∫ t in 0..1, t^m * (1 - t)^p = m! * p! / (m + p + 1)!`. -/
-
 /-- Master theorem packaging all kernel-verified components of `C_70a_v2`:
     Milman reverse Brunn-Minkowski upper bound `C_70 < 17419/10000 = 1.7419` and
     even slicing upper bound `L_sym < 29804/100000 = 0.29804`. -/
