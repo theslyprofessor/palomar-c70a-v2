@@ -876,7 +876,7 @@ theorem C_70a_upper_bound :
     norm_num [Finset.sum_range_succ, Nat.factorial]
   have hsq : (Real.sqrt (19 / 9) * Real.exp (j0 - 1 / 38)) ^ 2 < (17419 / 10000 : ℝ) ^ 2 := by
     have hrew : (Real.sqrt (19 / 9) * Real.exp (j0 - 1 / 38)) ^ 2 = (19 / 9) * Real.exp x := by
-      rw [mul_pow, Real.sq_sqrt (by norm_num), ← Real.exp_natCast_mul]
+      rw [mul_pow, Real.sq_sqrt (by norm_num), ← Real.exp_nat_mul]
       congr 1
     rw [hrew]
     nlinarith
@@ -909,7 +909,7 @@ theorem L_sym_upper_bound :
     have hpi_pos : 0 < Real.pi := Real.pi_pos
     have hrew : (Real.sqrt (19 / (36 * Real.pi * Real.exp 1)) * Real.exp (j0 - 1 / 38)) ^ 2 =
         19 / (36 * Real.pi * Real.exp y) := by
-      rw [mul_pow, Real.sq_sqrt (by positivity), ← Real.exp_natCast_mul]
+      rw [mul_pow, Real.sq_sqrt (by positivity), ← Real.exp_nat_mul]
       have hexp_rel : Real.exp 1 = Real.exp y * Real.exp (2 * (j0 - 1 / 38)) := by
         rw [← Real.exp_add]; congr 1; unfold y; ring
       rw [hexp_rel]
