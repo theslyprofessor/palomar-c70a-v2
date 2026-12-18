@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Lean 4 proof of Milman reverse Brunn-Minkowski C_70 < 1.7419 and even slicing L_sym < 0.29804"
+  description: >-
+    Lean 4.38.0-rc1 + Mathlib formalization certifying the complete analytic and
+    polynomial certificate for Milman's reverse Brunn-Minkowski constant C_70 < 17419/10000
+    (1.7419) and the even slicing constant L_sym < 29804/100000 (0.29804). Establishes the
+    global 3-variable operator inequality (h_dd r s)^2 <= phi a r s via exact 1D AM-GM collapse,
+    elementary rational upper bounds on u * hStar_deriv u, Bernstein positivity decompositions
+    on (0, 1] and shifted polynomial positivity on [1, infty), the global entropy envelope,
+    and both final numerical upper bounds using only standard Mathlib axioms.
+  authors:
+    - "Nakul Tiruviluamala"
+  license: "MIT"
+  responsible_maintainers:
+    - "Nakul Tiruviluamala"
+
+classification:
+  arxiv:
+    - "math.MG"
+    - "math.FA"
+  msc2020:
+    - "52A20"
+    - "52A40"
+
+sources:
+  - title: "Optimization Problems: Constant 70a (Milman reverse Brunn-Minkowski constant)"
+    contributors:
+      - name: "Terence Tao"
+        role: "maintainer"
+      - name: "Damek Davis"
+        role: "maintainer"
+      - name: "Paata Ivanisvili"
+        role: "maintainer"
+    id: "https://teorth.github.io/optimizationproblems/constants/70a.html"
+    type: "other"
+    location: "https://github.com/teorth/optimizationproblems/blob/main/constants/70a.md"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Problem definition and public ledger of bounds for constant 70a."
+
+status:
+  scope: >-
+    Proves PalomarBase.C_70a_v2.C_70a_v2_master in Solution.lean without importing
+    Challenge.lean, using only [propext, Classical.choice, Quot.sound] and zero sorry.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "PalomarBase.C_70a_v2.C_70a_v2_master"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+
+review:
+  status: "unreviewed"
+  notes: "Not independently peer-reviewed."
+
+automation:
+  methods:
+    - method: "agent"
+      prompting_notes: "Prepared with AI assistance under Nakul Tiruviluamala's direction, review, and verification."
